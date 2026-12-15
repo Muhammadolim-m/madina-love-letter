@@ -1,15 +1,15 @@
 :root {
-  --bg-top: #fff5f8;
-  --bg-mid: #fde6ef;
-  --bg-bottom: #f8d8e6;
-  --card-bg: rgba(255, 255, 255, 0.88);
-  --card-border: rgba(219, 146, 171, 0.42);
+  --bg-top: #4b0d1f;
+  --bg-mid: #68142b;
+  --bg-bottom: #2b0611;
+  --card-bg: rgba(255, 249, 251, 0.94);
+  --card-border: rgba(232, 180, 194, 0.55);
   --ink: #3a2230;
   --ink-muted: #7e5a6c;
-  --accent: #d44d7a;
-  --accent-deep: #9e2a55;
+  --accent: #9b1c40;
+  --accent-deep: #6b0f2a;
   --rose-gold: #d49b8f;
-  --shadow: 0 28px 70px rgba(158, 42, 85, 0.16);
+  --shadow: 0 28px 70px rgba(18, 2, 8, 0.55);
 }
 
 * {
@@ -22,9 +22,9 @@ body {
   min-height: 100vh;
   font-family: 'Cormorant Garamond', Georgia, serif;
   color: var(--ink);
-  background: radial-gradient(circle at 15% 20%, rgba(255, 255, 255, 0.9) 0%, transparent 42%),
-    radial-gradient(circle at 85% 15%, rgba(255, 214, 230, 0.75) 0%, transparent 40%),
-    radial-gradient(circle at 75% 85%, rgba(244, 194, 215, 0.65) 0%, transparent 45%),
+  background: radial-gradient(circle at 15% 20%, rgba(168, 36, 74, 0.42) 0%, transparent 45%),
+    radial-gradient(circle at 85% 15%, rgba(212, 155, 143, 0.22) 0%, transparent 40%),
+    radial-gradient(circle at 75% 85%, rgba(130, 18, 48, 0.45) 0%, transparent 48%),
     linear-gradient(155deg, var(--bg-top), var(--bg-mid) 52%, var(--bg-bottom));
   overflow-x: hidden;
   -webkit-font-smoothing: antialiased;
