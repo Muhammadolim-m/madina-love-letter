@@ -125,7 +125,7 @@ export default function App() {
 
             <footer className="letter-signature">
               <span className="signature-text">
-                Навсегда твой <span className="floating-heart">❤</span>
+                Душой всегда с тобой <span className="floating-heart">❤</span>
               </span>
             </footer>
 
